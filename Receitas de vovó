@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Receitas de Vovó</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>🍲 Receitas de Vovó</h1>
+    <p>O sabor da tradição que nunca sai de casa</p>
+</header>
+
+<section class="receita">
+    <h2>Bolo Caseiro de Fubá</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>2 xícaras de fubá</li>
+        <li>1 xícara de açúcar</li>
+        <li>3 ovos</li>
+        <li>2 colheres de manteiga</li>
+        <li>1 xícara de leite</li>
+        <li>1 colher de fermento</li>
+    </ul>
+
+    <h3>Modo de Preparo:</h3>
+    <p>
+        Misture os ovos, o açúcar e a manteiga até formar um creme.
+        Acrescente o leite e o fubá aos poucos. Por último coloque o fermento.
+        Leve ao forno a 180°C por cerca de 40 minutos.
+    </p>
+</section>
+
+<section class="receita">
+    <h2>Arroz Doce Cremoso</h2>
+    <h3>Ingredientes:</h3>
+    <ul>
+        <li>1 xícara de arroz</li>
+        <li>2 xícaras de água</li>
+        <li>1 litro de leite</li>
+        <li>1 lata de leite condensado</li>
+        <li>Canela a gosto</li>
+    </ul>
+
+    <h3>Modo de Preparo:</h3>
+    <p>
+        Cozinhe o arroz na água até ficar macio.
+        Acrescente o leite e o leite condensado e mexa até engrossar.
+        Finalize com canela por cima.
+    </p>
+</section>
+
+<footer>
+    <p>Feito com carinho ❤️ | Receitas que atravessam gerações</p>
+</footer>
+
+</body>
+</html>
